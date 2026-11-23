@@ -128,7 +128,7 @@ const photos = [
       <article class="photo" tabindex="0" role="button"
         data-id="${photo.id}"
         aria-label="Otwórz ${photo.title}">
-        <img class="photo-image" src="${photo.image}" alt="${photo.title}">
+        <img class="photo-image" src="${photo.image}" alt="${photo.title}" loading="lazy" decoding="async">
         <h3>${photo.title}</h3>
         <p>${photo.category}</p> · ${formatDate(photo.date)}</p>
         <div class="tags">
